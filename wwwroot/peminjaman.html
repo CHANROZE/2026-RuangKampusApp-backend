@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Peminjaman Ruangan</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h2>📋 Pencatatan Peminjaman Ruangan</h2>
+      <p>Ajukan peminjaman ruangan kampus</p>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>📝 Form Peminjaman</h2>
+        <form id="formPeminjaman" class="form-grid">
+          <input id="nama" type="text" placeholder="Nama Peminjam" required />
+          <input id="ruangan" type="text" placeholder="Nama Ruangan" required />
+          <input id="tanggal" type="date" required />
+          <button type="submit">➕ Simpan</button>
+        </form>
+      </section>
+
+      <section>
+        <table id="tabelPeminjaman">
+          <thead>
+            <tr>
+              <th>Nama</th>
+              <th>Ruangan</th>
+              <th>Tanggal</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+      <a href="index.html">⬅ Kembali</a>
+      <script src="js/app-peminjaman.js"></script>
+    </main>
+  </body>
+</html>
