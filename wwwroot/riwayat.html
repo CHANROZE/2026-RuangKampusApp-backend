@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Riwayat Peminjaman</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h2>📜 Riwayat Peminjaman</h2>
+    <div class="filter">
+      <input type="text" id="searchInput" placeholder="Cari nama peminjam..." />
+        <select id="ruanganSelect">
+            <option value="">Semua Ruangan</option>
+        </select>
+
+      <input type="date" id="startDate" />
+      <input type="date" id="endDate" />
+
+      <select id="sortSelect">
+        <option value="terbaru">Tanggal Terbaru</option>
+        <option value="terlama">Tanggal Terlama</option>
+        <option value="nama">Nama A-Z</option>
+      </select>
+      <button id="btnExport">⬇ Export CSV</button>
+      <button id="btnFilter">Filter</button>
+    </div>
+
+    <table id="tabelPeminjaman">
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Ruangan</th>
+          <th>Tanggal</th>
+        </tr>
+      </thead>
+
+      <tbody></tbody>
+    </table>
+
+    <a href="index.html">⬅ Kembali</a>
+    <script src="js/app-riwayat.js"></script>
+  </body>
+</html>
