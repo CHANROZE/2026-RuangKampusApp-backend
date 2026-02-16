@@ -7,8 +7,14 @@ builder.Services.AddDbContext<RuangKampusApi.Data.ApplicationDbContext>(options 
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddControllers();
-
+builder.Services.AddEndpointsApiExplorer(); // Tambahkan ini
+builder.Services.AddSwaggerGen();
 var app = builder.Build();
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
 
 app.UseDefaultFiles();
 app.UseStaticFiles();
@@ -58,6 +64,31 @@ app.MapDelete("/api/peminjaman/{id}", (int id) =>
     return Results.Ok();
 });
 
+// 🔐 LOGIN API (SIMULASI USER)
+app.MapPost("/api/auth/login", (LoginRequest req) =>
+{
+    // USER SIMULASI
+    if (req.Username == "user" && req.Password == "123")
+    {
+        return Results.Ok(new
+        {
+            username = "user",
+            role = "user"
+        });
+    }
+
+    // ADMIN SIMULASI
+    if (req.Username == "admin" && req.Password == "123")
+    {
+        return Results.Ok(new
+        {
+            username = "admin",
+            role = "admin"
+        });
+    }
+
+    return Results.Unauthorized();
+});
 
 app.Run();
 

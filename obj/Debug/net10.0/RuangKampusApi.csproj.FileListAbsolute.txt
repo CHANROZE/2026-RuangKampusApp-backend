@@ -33,8 +33,6 @@ D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\xvivmgxxi3-{0}-5ip
 D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\0ki2ix9sye-{0}-fpe3s845e1-fpe3s845e1.gz
 D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\geo5bu2t2i-{0}-nh6asaq8ye-nh6asaq8ye.gz
 D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\9d057mrsal-{0}-tb31lbrfhr-tb31lbrfhr.gz
-D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\j1yhsrcgez-{0}-tiyrn8u8vh-tiyrn8u8vh.gz
-D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\7ai23yf4j6-{0}-qjxbeb2ygl-qjxbeb2ygl.gz
 D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\krkxps4yn9-{0}-hqyofc4mbb-hqyofc4mbb.gz
 D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\RuangKampusApi.sourcelink.json
 D:\RuangKampusApp\RuangKampusApi\bin\Debug\net10.0\Humanizer.dll
@@ -164,3 +162,14 @@ D:\RuangKampusApp\RuangKampusApi\bin\Debug\net10.0\runtimes\win\lib\net9.0\Micro
 D:\RuangKampusApp\RuangKampusApi\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
 D:\RuangKampusApp\RuangKampusApi\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
 D:\RuangKampusApp\RuangKampusApi\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\RuangKampusApp\RuangKampusApi\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\RuangKampusApp\RuangKampusApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\RuangKampusApp\RuangKampusApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\RuangKampusApp\RuangKampusApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\RuangKampusApi.MvcApplicationPartsAssemblyInfo.cs
+D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\j1yhsrcgez-{0}-p71pyz8l68-p71pyz8l68.gz
+D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\7ai23yf4j6-{0}-gjmy8yoh04-gjmy8yoh04.gz
+D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\wciatbi2qr-{0}-u8z2xwma8p-u8z2xwma8p.gz
+D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\olel5kmmsf-{0}-myxxtmec25-myxxtmec25.gz
+D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\xvnwr4r650-{0}-wv0mwfoayk-wv0mwfoayk.gz
+D:\RuangKampusApp\RuangKampusApi\obj\Debug\net10.0\compressed\ddhagshj08-{0}-octhstyjzx-octhstyjzx.gz

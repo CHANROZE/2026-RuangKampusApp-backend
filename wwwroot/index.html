@@ -16,6 +16,7 @@
       <a href="peminjaman.html">Peminjaman</a>
       <a href="status.html">Status</a>
       <a href="riwayat.html">Riwayat</a>
+      <button onclick="logout()" class="logout-btn">Logout</button>
     </nav>
 
     <main class="container">
@@ -47,5 +48,18 @@
     </main>
 
     <footer class="footer">© 2026 Sistem Peminjaman Ruangan Kampus</footer>
+
+    <script>
+      const user = JSON.parse(localStorage.getItem("loginUser"));
+      if (!user) {
+        window.location.href = "login.html";
+      }
+    </script>
   </body>
 </html>
+<script>
+  function logout() {
+    localStorage.removeItem("loginUser");
+    window.location.href = "login.html";
+  }
+</script>

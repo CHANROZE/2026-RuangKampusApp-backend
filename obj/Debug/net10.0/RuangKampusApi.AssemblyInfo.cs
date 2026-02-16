@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RuangKampusApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f033706dba13e564a445ed66df348693abf0428")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31555ded503bee7a6a4e8f74e8d0ea82f7d446a4")]
 [assembly: System.Reflection.AssemblyProductAttribute("RuangKampusApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RuangKampusApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

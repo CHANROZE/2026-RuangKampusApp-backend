@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | Ruang Kampus</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-bg">
+
+<div class="auth-card">
+  <h2>📝 Register</h2>
+
+  <form id="registerForm">
+    <input id="nama" type="text" placeholder="Nama Lengkap" required>
+    <input id="email" type="email" placeholder="Email" required>
+    <input id="password" type="password" placeholder="Password" required>
+
+    <select id="role">
+      <option value="user">User</option>
+      <option value="admin">Admin</option>
+    </select>
+
+    <button type="submit">Daftar</button>
+  </form>
+
+  <p>Sudah punya akun?
+    <a href="login.html">Login</a>
+  </p>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

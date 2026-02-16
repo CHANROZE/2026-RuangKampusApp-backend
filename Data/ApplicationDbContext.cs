@@ -12,6 +12,6 @@ namespace RuangKampusApi.Data
 
         // Daftarkan Model (Tabel) kamu di sini
         // Contoh: public DbSet<Ruangan> Ruangans { get; set; }
-        //public DbSet<peminjaman> peminjaman { get; set; }
+        public DbSet<Peminjaman> Peminjamans { get; set; }
     }
 }
